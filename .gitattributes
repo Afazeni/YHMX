@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.woff2 binary
+*.webp binary
+*.bake binary
+*.jpg binary
+*.png binary
+*.gif binary
+LICENSES/*.txt whitespace=-blank-at-eof

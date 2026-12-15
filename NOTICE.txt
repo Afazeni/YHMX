@@ -1,0 +1,38 @@
+Required Notice: Copyright (c) 2026 YHMX (https://github.com/Yhmx6/YHMX)
+
+YHMX · Field Terminal 3.0
+
+The original software in this repository, including scripts, HTML, CSS,
+shaders, tests and build tools, is distributed under the PolyForm
+Noncommercial License 1.0.0. See LICENSE or
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+For the visual works and documentation in which YHMX holds rights, including
+scene artwork, rendered previews, the project graphics and the README, YHMX
+grants a separate Creative Commons Attribution-NonCommercial 4.0 International
+license. See LICENSES/CC-BY-NC-4.0.txt or
+https://creativecommons.org/licenses/by-nc/4.0/
+Attribution for the original artwork: YHMX, Field Terminal, 2026,
+https://github.com/Yhmx6/YHMX. Indicate changes when sharing adaptations.
+The landscapes depict fictional places. The three photographic scenes use
+AI-assisted imagery. The licenses only cover rights the author can grant.
+
+The YHMX name, logotype and personal mark identify the original project.
+They may be displayed as included in the sample and to credit the author.
+No rights to claim the author's identity, endorsement or trademark rights
+are granted. Replace the identity when publishing your own portfolio.
+
+Third-party software and typefaces keep their own licenses. The project
+licenses do not change their permissions or cover user-created notes.
+Distributed third-party components and their accompanying notices:
+  Three.js        MIT           dist/three-LICENSE.txt
+  fflate          MIT           dist/fflate-LICENSE.txt
+  Anybody         SIL OFL 1.1   media/fonts/anybody-LICENSE.txt
+  Martian Mono    SIL OFL 1.1   media/fonts/martian-mono-LICENSE.txt
+  Noto Sans SC    SIL OFL 1.1   media/fonts/noto-sans-sc-LICENSE.txt
+
+The build copies the two software notices from their installed packages.
+Standalone editions embed these notices in the document. Generated works
+and forks must retain applicable attribution and notices. Obtain a
+separate license from the relevant rights holders for commercial use of
+the project's original software or artwork.

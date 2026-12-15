@@ -1,0 +1,39 @@
+{
+  "name": "yhmx-field-terminal",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/build.mjs && node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "pages": "node tools/build.mjs && node tools/release.mjs --pages",
+    "release": "node tools/build.mjs && node tools/release.mjs",
+    "test": "node tools/build.mjs && node tests/run.mjs",
+    "test:logic": "node tests/run.mjs logic",
+    "test:ui": "node tests/run.mjs ui",
+    "test:layout": "node tests/run.mjs layout",
+    "test:release": "node tests/release.mjs",
+    "test:pages": "node tests/pages.mjs",
+    "test:published": "node tests/published.mjs",
+    "photo": "node tools/photo.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2",
+    "playwright-core": "1.65.1",
+    "sharp": "0.35.6"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "An interactive portfolio along a railway, with three WebGL landscapes, eight kinetic prints and a local journal.",
+  "homepage": "https://yhmx6.github.io/YHMX/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yhmx6/YHMX.git"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}
