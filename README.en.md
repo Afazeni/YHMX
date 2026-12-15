@@ -7,11 +7,17 @@
 
 # YHMX · Field Terminal
 
-**[Launch the portfolio](https://yhmx6.github.io/YHMX/)** · [Offline HTML](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html) · [Static site ZIP](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-site.zip) · [简体中文](README.md)
+**[Launch the portfolio](https://yhmx6.github.io/YHMX/)** · [Gallery](docs/gallery.md) · [Offline HTML](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html) · [Static site ZIP](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-site.zip) · [简体中文](README.md)
 
 Three fictional stops share a railway. Pick the coastal viaduct on the model, open the camera, and find the same bridge above the bay. Set a phase on the mechanical orrery to see it printed on a moon poster. The Chinese-language site runs on native JavaScript, Three.js, WebGL and Canvas.
 
 **Source available for noncommercial use.** The project does not grant permission for commercial products, paid website commissions or template sales. See [licensing](#licensing) before using the code or artwork.
+
+## Along the Line
+
+<a href="docs/images/stills/nine.webp"><img width="100%" src="docs/images/stills/nine.webp" alt="Nine frames from Along the Line, featuring the three stations, rover, typewriter, orrery, dial and two prints"></a>
+
+The nine images from the closing shot of *Along the Line*, arranged as a square contact sheet. Select the image to enlarge it, or browse the [three stations](docs/gallery.md#三站对照), [mechanical studies](docs/gallery.md#机械拆解) and [film stills](docs/gallery.md#片头与片尾).
 
 ## Explore
 
@@ -27,7 +33,21 @@ Three fictional stops share a railway. Pick the coastal viaduct on the model, op
 - [Eight kinetic prints](https://yhmx6.github.io/YHMX/#ideas/ridge) · Separate the inks, adjust the print and save a PNG.
 - [Camera](https://yhmx6.github.io/YHMX/#gallery/coast) · Press `V` to separate the layers, `B` for the original coastal artwork or `S` to take a picture.
 
+<a href="docs/images/stills/cutaway.webp"><img width="49%" src="docs/images/stills/cutaway.webp" alt="A yellow section cut beneath the antenna array and its elevation profile"></a> <a href="docs/images/stills/plates.webp"><img width="49%" src="docs/images/stills/plates.webp" alt="Four photographic layers separated in perspective"></a>
+
+Press `V` on the home screen to cut a section through the terrain. In the camera, the same key separates the scene into four layers.
+
+<a href="docs/images/stills/dial-night.webp"><img width="49%" src="docs/images/stills/dial-night.webp" alt="Night dial with the prints section selected"></a> <a href="docs/images/stills/dial-day.webp"><img width="49%" src="docs/images/stills/dial-day.webp" alt="Day dial with the same terrain registration"></a>
+
+<a href="docs/images/stills/snow-badge.webp"><img width="32%" src="docs/images/stills/snow-badge.webp" alt="A yellow pass pulled to the right at the observatory"></a> <a href="docs/images/stills/coast-badge.webp"><img width="32%" src="docs/images/stills/coast-badge.webp" alt="Coastline pass with a blue dial and outlined lettering"></a> <a href="docs/images/stills/array-badge.webp"><img width="32%" src="docs/images/stills/array-badge.webp" alt="Array pass in orange and chalk white"></a>
+
 Use `T` for the light/dark dial, `J` for the journal and `?` for the controls. The mouse wheel moves between sections. Use the arrow keys or swipe to change the item in view.
+
+## Eight kinetic prints
+
+<a href="docs/images/stills/prints.webp"><img width="100%" src="docs/images/stills/prints.webp" alt="All eight prints, from Atlas to Dawn"></a>
+
+[Open the individual prints](docs/gallery.md#八张海报) · [Ridge detail](docs/images/stills/ridge-detail.webp) · [Dawn colour separation](docs/images/stills/separation.webp)
 
 ## Run a local copy
 
@@ -63,3 +83,7 @@ The original software uses [PolyForm Noncommercial 1.0.0](LICENSE). Include the 
 Original artwork and documentation are available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) to the extent YHMX holds the rights. Credit [YHMX](https://github.com/Yhmx6/YHMX), include the license link and indicate changes. The fictional landscapes use AI-assisted imagery. Use your own identity for your portfolio. Third-party notices remain in effect. Obtain separate authorization from the relevant rights holders for commercial use.
 
 [Design notes](docs/field-guide.md) · [Customization guide](docs/customize.md) · [Contributing](CONTRIBUTING.md) · [中文](README.md)
+
+---
+
+<a href="docs/images/stills/last-frame.webp"><img width="100%" src="docs/images/stills/last-frame.webp" alt="Final frame of Along the Line, with nine prints around the YHMX wordmark and the original music credit"></a>

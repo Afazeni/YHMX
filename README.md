@@ -7,7 +7,7 @@
 
 # YHMX · 个人终端
 
-**[打开在线作品集](https://yhmx6.github.io/YHMX/)**　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
+**[打开在线作品集](https://yhmx6.github.io/YHMX/)**　·　[截图与海报](docs/gallery.md)　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
 
 一条铁路线串起三处虚构地景。选中海岸环线，再打开影像记录，就能看到白模里的高架桥出现在海湾上空。转动一台机械地月仪，旁边的月相海报也会换成对应的相位。
 
@@ -15,7 +15,13 @@
 
 **仅限非商业用途。** 可以学习代码、制作非商业个人主页、分享符合许可的修改版。禁止将本项目用于模板售卖、付费建站或商业产品。[许可范围与署名](#许可与署名)
 
-## 从四个画面开始
+## 《沿线》九宫格
+
+<a href="docs/images/stills/nine.webp"><img width="100%" src="docs/images/stills/nine.webp" alt="《沿线》九宫格，三站地形、巡视车、打字机、地月仪、转盘和两张海报"></a>
+
+演示片片尾的九张原图，重新排成一张方形图版。点图可放大，也可以直接看[三站白模与影像对照](docs/gallery.md#三站对照)、[五件机械拆解](docs/gallery.md#机械拆解)或[影片分镜](docs/gallery.md#片头与片尾)。
+
+## 交互截图
 
 <a href="https://yhmx6.github.io/YHMX/#home/map"><img width="49%" src="docs/images/map.webp" alt="全线地形，俯瞰轨道穿过三处地貌"></a>
 <a href="https://yhmx6.github.io/YHMX/#projects/rover"><img width="49%" src="docs/images/parts.webp" alt="月面巡视车，拆开前轮、桅杆与太阳翼"></a>
@@ -29,7 +35,21 @@
 **[灵感手记](https://yhmx6.github.io/YHMX/#ideas/ridge)**　切换八张动态海报，打开印刷工具，分开查看各色印版，再导出 PNG。<br>
 **[影像记录](https://yhmx6.github.io/YHMX/#gallery/coast)**　把海岸画面拆成四层，切换原画与摄影风格图，重新取景并保存相纸。
 
+<a href="docs/images/stills/cutaway.webp"><img width="49%" src="docs/images/stills/cutaway.webp" alt="剖面制图，立体地形下的黄色切面与高差曲线"></a> <a href="docs/images/stills/plates.webp"><img width="49%" src="docs/images/stills/plates.webp" alt="四层空间底片展开，远景和前景分离"></a>
+
+**剖面制图与空间底片**　在首页按 `V`，拖动切线查看地形高差。在影像记录中按同一个键，把远景、标绘、主体和前景分开。
+
+<a href="docs/images/stills/dial-night.webp"><img width="49%" src="docs/images/stills/dial-night.webp" alt="转盘夜间模式，黄色选区停在灵感手记"></a> <a href="docs/images/stills/dial-day.webp"><img width="49%" src="docs/images/stills/dial-day.webp" alt="转盘日间模式，中央地形保持原位"></a>
+
+<a href="docs/images/stills/snow-badge.webp"><img width="32%" src="docs/images/stills/snow-badge.webp" alt="向右拉起雪线观测站的黄色证件"></a> <a href="docs/images/stills/coast-badge.webp"><img width="32%" src="docs/images/stills/coast-badge.webp" alt="海岸环线的蓝色证件与背后的透视字标"></a> <a href="docs/images/stills/array-badge.webp"><img width="32%" src="docs/images/stills/array-badge.webp" alt="赤沙阵列证件与橙红色字标"></a>
+
 按 `T` 打开[转盘](https://yhmx6.github.io/YHMX/#home/dial)，切换明暗，进入「个人档案」。拖一下证件再放手，或点击翻面。滚轮在四个公开栏目之间循环，方向键切换当前作品。手机上可以横滑、双指取景。更多按键与触控操作见站内「设置 → 操作指南」。
+
+## 八张动态海报
+
+<a href="docs/images/stills/prints.webp"><img width="100%" src="docs/images/stills/prints.webp" alt="灵感手记八张海报，从地形拓印到晨昏分界"></a>
+
+[逐张打开海报](docs/gallery.md#八张海报)　·　[看山脊剖面局部](docs/images/stills/ridge-detail.webp)　·　[看晨昏分界拆版](docs/images/stills/separation.webp)
 
 ## 本地运行
 
@@ -67,3 +87,7 @@ npm start
 - YHMX 名称与标志用于标识作者和原始项目。制作个人主页时请替换成自己的标识。Three.js、fflate 和字体保留[各自的许可](NOTICE.txt)。
 
 商业用途需要另行取得相关权利人的授权。
+
+---
+
+<a href="docs/images/stills/last-frame.webp"><img width="100%" src="docs/images/stills/last-frame.webp" alt="《沿线》片尾，九张画面围绕 YHMX 字标，底部保留原片音乐署名"></a>
