@@ -11,7 +11,7 @@
 
 Three fictional stops share a railway. Pick the coastal viaduct on the model, open the camera, and find the same bridge above the bay. Set a phase on the mechanical orrery to see it printed on a moon poster. The Chinese-language site runs on native JavaScript, Three.js, WebGL and Canvas.
 
-**Source available for noncommercial use.** The project does not grant permission for commercial products, paid website commissions or template sales. See [licensing](#licensing) before using the code or artwork.
+**[MIT code, commercial use allowed](LICENSE) · [CC BY-NC 4.0 artwork and documentation prose, noncommercial use only](#licensing)**
 
 ## Along the Line
 
@@ -78,9 +78,11 @@ The author journal lives in the local browser's IndexedDB. There is no cloud syn
 
 ## Licensing
 
-The original software uses [PolyForm Noncommercial 1.0.0](LICENSE). Include the license or its URL and retain the Required Notice in [NOTICE.txt](NOTICE.txt) when sharing copies. The license text defines permitted purposes, including specific personal and organizational uses. Its noncommercial restriction falls outside the [Open Source Definition](https://opensource.org/osd).
+- **Code · [MIT](LICENSE)**. The original software, shaders, procedural geometry, tools, tests and code examples may be used commercially, modified and redistributed. Retain the copyright and permission notices in all copies or substantial portions of the software.
+- **Artwork and editorial content · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**. This covers the original scene artwork, model renders, posters, screenshots, film stills and documentation prose to the extent YHMX holds the rights. For noncommercial sharing or adaptations, credit [YHMX](https://github.com/Yhmx6/YHMX), link to the license and indicate changes. The fictional landscapes include AI-assisted imagery.
+- **Identity and third-party works**. Use your own branding. Three.js, fflate and the fonts retain their own terms. See [NOTICE.txt](NOTICE.txt).
 
-Original artwork and documentation are available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) to the extent YHMX holds the rights. Credit [YHMX](https://github.com/Yhmx6/YHMX), include the license link and indicate changes. The fictional landscapes use AI-assisted imagery. Use your own identity for your portfolio. Third-party notices remain in effect. Obtain separate authorization from the relevant rights holders for commercial use.
+You can use the renderer, navigation and interactions in a commercial project. Replace the bundled CC BY-NC materials and text with content cleared for commercial use, or obtain separate permission for those materials.
 
 [Design notes](docs/field-guide.md) · [Customization guide](docs/customize.md) · [Contributing](CONTRIBUTING.md) · [中文](README.md)
 

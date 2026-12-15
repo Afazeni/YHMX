@@ -13,7 +13,7 @@
 
 这是一个用原生 JavaScript、Three.js 和 Canvas 制作的个人网站。浏览器负责绘制地形、列车、机械结构和印版，发布后只需静态托管。
 
-**仅限非商业用途。** 可以学习代码、制作非商业个人主页、分享符合许可的修改版。禁止将本项目用于模板售卖、付费建站或商业产品。[许可范围与署名](#许可与署名)
+**[代码采用 MIT，可商用](LICENSE)　·　[视觉素材与文档正文采用 CC BY-NC 4.0，仅限非商业使用](#许可与署名)**
 
 ## 《沿线》九宫格
 
@@ -80,13 +80,11 @@ npm start
 
 ## 许可与署名
 
-本项目公开源码，附带非商业使用限制。它不符合 [OSI 的开放源代码定义](https://opensource.org/osd)。
+- **代码 · [MIT](LICENSE)**　原创程序、着色器、程序化建模逻辑、构建工具、测试和文档中的代码示例均可商用、修改和分发。在软件副本或实质性部分中保留 MIT 版权和许可声明。
+- **视觉素材与文档正文 · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)**　适用于 YHMX 有权授权的场景图、模型渲染图、海报、截图、影片静帧和说明文字。非商业分享或改编时请注明作者 YHMX、[项目出处](https://github.com/Yhmx6/YHMX)、许可链接及修改情况。三站为虚构地景，摄影风格图像采用 AI 辅助制作。
+- **标识和第三方资源**　YHMX 名称与标志用于标识原作者。搭建自己的站点时请换用自己的品牌。Three.js、fflate 与字体保留各自许可。详见 [NOTICE.txt](NOTICE.txt)。
 
-- 原创代码采用 [PolyForm Noncommercial 1.0.0](LICENSE)。再分发时应随附许可全文或其网址，并保留 [NOTICE.txt](NOTICE.txt) 中的 Required Notice。具体允许的个人及机构用途以许可原文为准。
-- 作者有权授权的原创视觉素材和文档采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。分享时标明作者 YHMX、[项目出处](https://github.com/Yhmx6/YHMX)、许可和修改情况。三站为虚构地景，摄影风格图像采用 AI 辅助制作。
-- YHMX 名称与标志用于标识作者和原始项目。制作个人主页时请替换成自己的标识。Three.js、fflate 和字体保留[各自的许可](NOTICE.txt)。
-
-商业用途需要另行取得相关权利人的授权。
+商业项目可以复用地形渲染、导航和交互代码。若要一并使用随项目提供的 CC BY-NC 素材或正文，需另获授权，或换成自己有权商用的内容。
 
 ---
 

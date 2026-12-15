@@ -1,7 +1,7 @@
 {
   "name": "yhmx-field-terminal",
   "private": true,
-  "version": "3.0.0",
+  "version": "3.0.1",
   "type": "module",
   "scripts": {
     "start": "node tools/build.mjs && node tools/serve.mjs",
@@ -26,7 +26,7 @@
     "playwright-core": "1.65.1",
     "sharp": "0.35.6"
   },
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "description": "An interactive portfolio along a railway, with three WebGL landscapes, eight kinetic prints and a local journal.",
   "homepage": "https://yhmx6.github.io/YHMX/",
   "repository": {

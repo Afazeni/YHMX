@@ -1,38 +1,51 @@
-Required Notice: Copyright (c) 2026 YHMX (https://github.com/Yhmx6/YHMX)
+YHMX · Field Terminal
+Copyright (c) 2026 YHMX
+https://github.com/Yhmx6/YHMX
 
-YHMX · Field Terminal 3.0
+Software · MIT
 
-The original software in this repository, including scripts, HTML, CSS,
-shaders, tests and build tools, is distributed under the PolyForm
-Noncommercial License 1.0.0. See LICENSE or
-https://polyformproject.org/licenses/noncommercial/1.0.0
+The MIT License in LICENSE applies to the original software, including
+JavaScript, HTML, CSS, shaders, procedural geometry, configuration,
+build tools, tests, code examples and inline code documentation.
+The package metadata describes this software license. Commercial use,
+modification and redistribution of the code are permitted. Include the
+copyright and permission notices from LICENSE in all copies or substantial
+portions of the software.
 
-For the visual works and documentation in which YHMX holds rights, including
-scene artwork, rendered previews, the project graphics and the README, YHMX
-grants a separate Creative Commons Attribution-NonCommercial 4.0 International
-license. See LICENSES/CC-BY-NC-4.0.txt or
-https://creativecommons.org/licenses/by-nc/4.0/
-Attribution for the original artwork: YHMX, Field Terminal, 2026,
-https://github.com/Yhmx6/YHMX. Indicate changes when sharing adaptations.
-The landscapes depict fictional places. The three photographic scenes use
-AI-assisted imagery. The licenses only cover rights the author can grant.
+Artwork and editorial content · CC BY-NC 4.0
+
+To the extent YHMX holds the rights, the original visual assets and
+standalone editorial content are licensed under Creative Commons
+Attribution-NonCommercial 4.0 International. This includes scene artwork,
+pre-rendered model images, poster artwork, screenshots and film stills
+(including media/visual, media/models and docs/images), as well as the
+original prose in the READMEs and guides. These materials keep their
+separate license when bundled with the software or embedded in HTML.
+The three fictional landscapes include AI-assisted imagery.
+
+When sharing these materials, credit YHMX, identify Field Terminal (2026),
+include the source and license links below, indicate changes and retain
+applicable notices. Commercial use of these materials requires separate
+permission unless otherwise permitted by law. Use your own or separately
+licensed assets and text for a commercial site.
+
+Source    https://github.com/Yhmx6/YHMX
+License   https://creativecommons.org/licenses/by-nc/4.0/
+Full text LICENSES/CC-BY-NC-4.0.txt
+
+Identity and third-party works
 
 The YHMX name, logotype and personal mark identify the original project.
-They may be displayed as included in the sample and to credit the author.
-No rights to claim the author's identity, endorsement or trademark rights
-are granted. Replace the identity when publishing your own portfolio.
+They may be shown as included in the sample and for credit. No trademark
+rights or endorsement are granted. Use your own identity for your site.
+The project licenses do not cover private journal entries or user content.
 
-Third-party software and typefaces keep their own licenses. The project
-licenses do not change their permissions or cover user-created notes.
-Distributed third-party components and their accompanying notices:
+Third-party software and fonts retain their own terms. The build copies
+the software licenses from the installed packages and embeds the notices
+in standalone editions.
+
   Three.js        MIT           dist/three-LICENSE.txt
   fflate          MIT           dist/fflate-LICENSE.txt
   Anybody         SIL OFL 1.1   media/fonts/anybody-LICENSE.txt
   Martian Mono    SIL OFL 1.1   media/fonts/martian-mono-LICENSE.txt
   Noto Sans SC    SIL OFL 1.1   media/fonts/noto-sans-sc-LICENSE.txt
-
-The build copies the two software notices from their installed packages.
-Standalone editions embed these notices in the document. Generated works
-and forks must retain applicable attribution and notices. Obtain a
-separate license from the relevant rights holders for commercial use of
-the project's original software or artwork.
