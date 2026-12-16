@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>美术资源库 · YHMX</title>
+  <link rel="icon" href="./files/01-brand/mark.svg" type="image/svg+xml">
+  <link href="./files/11-system/tokens.css" rel="stylesheet">
+  <link href="./library.css" rel="stylesheet">
+  <script defer src="./data/catalog.js"></script>
+  <script defer src="./data/guide.js"></script>
+  <script defer src="./data/banks.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#results">跳到内容</a>
+  <header class="mast">
+    <div class="frame top">
+      <a class="brand" href="#assets" aria-label="YHMX 资源总览"><i><img src="./files/01-brand/mark.svg" alt=""></i><img src="./files/01-brand/wordmark.svg" alt="YHMX"></a>
+      <nav aria-label="主栏目">
+        <a href="#assets" data-page="assets">资源总览</a>
+        <a href="#archive" data-page="archive">设计档案</a>
+        <a href="#guide" data-page="guide">执行标准</a>
+        <a href="#sources" data-page="sources">源码索引</a>
+      </nav>
+      <div class="utilities">
+        <button class="plain tool-search" data-act="search" aria-label="打开搜索" title="搜索资源（/）"><i data-glyph="search"></i></button>
+        <button class="bag" data-act="bag" title="查看和导出选集"><i data-glyph="folder"></i><b>我的选集</b><output id="bagCount">0</output></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="splash" aria-labelledby="headline">
+      <div class="scenery" aria-hidden="true">
+        <div class="isoline"></div>
+        <div class="huge">01</div>
+        <svg class="sundial" viewBox="-280 -280 560 560"></svg>
+        <div class="sun"></div>
+        <img class="landscape" src="./files/04-landscape/01-snow/site-01.webp" alt="" fetchpriority="high">
+        <div class="framecorners"><i></i><i></i></div>
+      </div>
+      <div class="frame hero">
+        <div class="caption">
+          <div class="overline"><i class="stripes"></i><span id="issue">FIELD ASSETS</span></div>
+          <h1 id="headline">美术资源库</h1>
+          <div id="ledger"></div>
+        </div>
+        <div class="where" aria-label="封面取景">
+          <div class="direction"><b id="sceneTitle">雪线观测站</b><span id="sceneCode">OBSERVATORY</span></div>
+          <div class="station-tabs"></div>
+        </div>
+      </div>
+    </section>
+    <section class="frame workspace" id="results" tabindex="-1">
+      <div class="catalog-controls">
+        <div class="controls">
+          <div id="scope" class="tabs" role="group" aria-label="筛选范围"></div>
+          <div class="filterset">
+            <label class="lookup"><i data-glyph="search"></i>
+              <input id="query" type="search" spellcheck="false" autocomplete="off" placeholder="搜索名称、用途或编号" aria-label="搜索名称、用途或编号">
+              <kbd>/</kbd>
+            </label>
+            <label class="drop" id="siteFilter"><select id="site" aria-label="站点或版本"></select><i data-glyph="down"></i></label>
+            <label class="drop" id="formatFilter"><select id="format" aria-label="格式或场景"></select><i data-glyph="down"></i></label>
+            <div class="density" role="group" aria-label="视图"><button data-act="tiles" title="网格" aria-label="网格"><i data-glyph="grid"></i></button><button data-act="rows" title="列表" aria-label="列表"><i data-glyph="list"></i></button></div>
+          </div>
+        </div>
+        <div class="group-line"><div class="families" role="group" aria-label="分类"></div><small class="matches" aria-live="polite"></small></div>
+      </div>
+      <div id="shelf" aria-live="polite"></div>
+      <div id="more"></div>
+    </section>
+  </main>
+  <footer class="frame foot"><span><i class="stripes"></i>YHMX <em>/</em> FIELD LIBRARY</span><a href="https://github.com/Yhmx6/YHMX/tree/main/art-library" target="_blank" rel="noopener noreferrer">使用与许可 ↗</a><button data-act="up">回到顶部 ↑</button></footer>
+  <dialog id="entry" aria-labelledby="entryName"></dialog>
+  <dialog id="drawer" aria-labelledby="drawerName"></dialog>
+  <dialog id="code" aria-labelledby="codeName"></dialog>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <noscript>目录预览需要 JavaScript。可直接进入 files 文件夹，按中文说明中的编号找到原件。</noscript>
+</body>
+</html>

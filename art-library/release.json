@@ -1,0 +1,16 @@
+{
+  "repo": "Yhmx6/YHMX",
+  "tag": "art-v1.0.0",
+  "assets": [
+    {
+      "name": "YHMX-Art-Library.zip",
+      "sha256": "5f125ee7314810a15944355aa4630f3df13f91ac4fd0ac54b48c982f95d5284c",
+      "size": 984855600
+    },
+    {
+      "name": "YHMX-Art-Kit.zip",
+      "sha256": "0d052b45ca95321c6a17b33ae5ad358d43ed65ad1415252b3c58538df5fc02e3",
+      "size": 140704747
+    }
+  ]
+}

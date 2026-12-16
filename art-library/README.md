@@ -1,6 +1,8 @@
 # YHMX 美术资源库
 
-[GitHub Releases 下载入口](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0)　·　[回到作品集](../README.md)　·　[English](#english)
+[打开在线资源库](https://yhmx6.github.io/YHMX/art-library/)　·　[设计档案](https://yhmx6.github.io/YHMX/art-library/#archive)　·　[执行标准](https://yhmx6.github.io/YHMX/art-library/#guide)　·　[源码索引](https://yhmx6.github.io/YHMX/art-library/#sources)　·　[GitHub Releases 下载入口](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0)　·　[回到作品集](../README.md)　·　[English](#english)
+
+不下载也能使用在线版。可以先试试[对照海岸环线](https://yhmx6.github.io/YHMX/art-library/#asset/scene-02)、[拉开地层](https://yhmx6.github.io/YHMX/art-library/#asset/slice-02)或[印一张山脊剖面](https://yhmx6.github.io/YHMX/art-library/#asset/print-ridge)。
 
 ## 选哪个包
 
@@ -47,8 +49,26 @@
 
 ## English
 
-Open the [art-v1.0.0 release](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0) and download a named asset. **YHMX-Art-Library.zip** is the full offline viewer. Extract it completely and open the top-level `index.html`, keeping both folders together. Use **YHMX-Art-Kit.zip** for the 252 reusable entries alone. The automatic source-code archives contain the website code.
+Use the [online Art Library](https://yhmx6.github.io/YHMX/art-library/) or open the [art-v1.0.0 release](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0) and download a named asset. **YHMX-Art-Library.zip** is the full offline viewer. Extract it completely and open the top-level `index.html`, keeping both folders together. Use **YHMX-Art-Kit.zip** for the 252 reusable entries alone. The automatic source-code archives contain the website code.
 
 Explore 335 assets, 447 design studies, 2,418 unique frames and 15 interactive snapshots. Four camera experiments are documented through still images only. Compare artwork by dragging the divider, rotate a terrain model, edit the eight prints, and export a set with reference notes. Look under the standards folder for the style guide, notices and credits. No additional website is required.
 
 Original code uses [MIT](../LICENSE). Original artwork, exported assets, audio samples and editorial content use [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). See [NOTICE.txt](../NOTICE.txt) for attribution and third-party licenses.
+
+## 开发与部署
+
+这个目录保存查看器源代码、[资源索引](catalog.json)、[设计档案索引](archive.json) 和 [基础变量](standards/tokens.json)。原件、档案图及离线分包随 [art-v1.0.0](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0) 发布，避免把大型二进制文件放入 Git 历史。
+
+只查目录时，在仓库根目录运行 `npm run art:find -- 海岸 线稿`。结果会优先列出现行版本，并给出素材链接、关联路径和历史取舍。此命令只读取仓库内的 JSON 索引，无需下载大文件。
+
+构建预览时，在仓库根目录使用 Node.js 22.14+ 与 Python 3.11+。第一次构建会下载完整公开包并校验 [release.json](release.json) 中固定的大小和 SHA-256。随后复用本地缓存。若已有完整公开包，可以通过环境变量 `YHMX_ART_BUNDLE` 传入 ZIP 路径，`YHMX_PYTHON` 可指定 Python 解释器。
+
+```sh
+npm ci
+npm run art:build
+npm run art:serve
+```
+
+打开 [本机资源库](http://127.0.0.1:4174/YHMX/art-library/)。`npm run art:check` 复核文件哈希、模型分包、历史引用与隐私边界。安装 Edge 后可运行 `npm run art:test`，或设置 `BROWSER=chrome` 使用 Chrome。离线包不需要安装上述开发工具。
+
+本仓库的 GitHub Pages 先生成并检查原有的访客站，再用 `npm run art:pages` 将校验过的两个目录合并至 `.work/art-pages`。原网站的首页、作者版和随记数据库保持独立。复刻仓库默认仅部署自己的访客站，无需下载资源库。网页版的九份 GLB 从压缩数据按需读取，下载后的文件与原件 SHA-256 一致。发布新素材时同步更新两个索引、发行包版本与校验值。

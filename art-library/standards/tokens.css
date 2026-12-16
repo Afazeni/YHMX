@@ -1,0 +1,65 @@
+@font-face{font-family:Anybody;font-stretch:50% 150%;font-weight:100 900;src:url(../../media/fonts/anybody.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Martian;font-weight:100 800;src:url(../../media/fonts/martian-mono.woff2) format("woff2");font-display:swap}
+@font-face{font-family:FieldSC;font-weight:100 900;src:url(../../media/fonts/field-sc.woff2) format("woff2");font-display:swap}
+
+:root{
+  --paper: #f5f5f3;
+  --ink: #171819;
+  --white: #fff;
+  --yellow: #ffef00;
+  --muted: #777a7d;
+  --mono: Martian,Consolas,monospace;
+  --display: Anybody,Arial,sans-serif;
+  --zh: FieldSC,"PingFang SC","Microsoft YaHei",sans-serif;
+  --body: Anybody,var(--zh);
+  --pad: clamp(40px,5.4vw,128px);
+  --bottom: clamp(30px,6.2vh,96px);
+  --edge: clamp(30px,3.6vw,90px);
+  --top: clamp(28px,5.6vh,84px);
+  --ease: cubic-bezier(.18,.78,.21,1);
+  --depth: 0 3px 12px #1113;
+  --cut-action: polygon(0 0,100% 0,100% 72%,92% 100%,0 100%);
+  --cut-tool: polygon(0 0,100% 0,100% 78%,78% 100%,0 100%);
+  --cut-tab: polygon(0 0,100% 0,100% 77%,calc(100% - 8px) 100%,0 100%);
+  --duration-home: 528ms;
+  --duration-ideas: 535ms;
+  --duration-gallery: 548ms;
+  --duration-log: 526ms;
+  --band-01: #ffec00;
+  --band-02: #7ddeee;
+  --band-03: #ff6947;
+  --ease-snap: cubic-bezier(.19,.95,.2,1.22);
+  --ease-settle: cubic-bezier(.18,.76,.19,1.1);
+  --ease-bounce: cubic-bezier(.18,1.48,.32,1);
+  --ease-accelerate: cubic-bezier(.69,.02,.17,1);
+  --ease-glide: cubic-bezier(.16,.92,.22,1);
+}
+@supports (animation-timing-function: linear(0,1)){
+  :root{
+    --ease-snap: linear(0,0.05561,0.18974,0.36095,0.53851,0.70175,0.83877,0.94452,1.01899,1.0654,1.08878,1.09475,1.0888,1.07572,1.05937,1.04258,1.02725,1.01447,1.00466,0.9978,0.99358,0.9915,0.99103,0.99165,0.99293,0.99449,0.99607,0.99751,0.9987,0.99961,1.00024,1.00063,1);
+    --ease-settle: linear(0,0.04298,0.14562,0.27688,0.41535,0.54725,0.6646,0.76364,0.84352,0.90522,0.95081,0.98283,1.00395,1.01665,1.02316,1.02533,1.02466,1.02228,1.01904,1.01553,1.01213,1.00906,1.00645,1.00433,1.00268,1.00145,1.00057,0.99999,0.99963,0.99943,0.99936,0.99937,1);
+    --ease-bounce: linear(0,0.07774,0.26372,0.49468,0.72194,0.91367,1.05385,1.1393,1.17589,1.17465,1.14839,1.10932,1.0674,1.02969,1.00027,0.98065,0.97041,0.9679,0.9709,0.97714,0.98461,0.99183,0.99782,1.00213,1.00468,1.0057,1.00555,1.00464,1.00336,1.00202,1.00083,0.99992,1);
+    --ease-accelerate: cubic-bezier(.69,.02,.17,1);
+    --ease-glide: cubic-bezier(.16,.92,.22,1);
+  }
+}
+[data-dial="night"]{
+  --terminal-ink: #f1f4f5;
+  --terminal-muted: #bec8ce;
+  --led: var(--yellow);
+  --rule: #e7f2ff46;
+}
+[data-dial="day"]{
+  --terminal-ink: #171e21;
+  --terminal-muted: #344046;
+  --rule: #11191f42;
+  --led: #11191f;
+}
+@media(prefers-reduced-motion:reduce){
+  :root{
+    --duration-home: 0ms;
+    --duration-ideas: 0ms;
+    --duration-gallery: 0ms;
+    --duration-log: 0ms;
+  }
+}

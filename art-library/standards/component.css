@@ -1,0 +1,21 @@
+/* YHMX 独立样稿示例。在宿主网站中优先使用原有组件类。 */
+@import url("./tokens.css");
+.yh-field{background:var(--paper);color:var(--ink);font:500 16px/1.45 var(--body)}
+.yh-field :is(button,a,input):focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.yh-button,.yh-tool{
+  display:inline-flex;align-items:center;justify-content:center;gap:.67em;min-height:44px;
+  color:var(--ink);background:var(--yellow);padding:.7em 1.2em;border:0;
+  font:800 1rem/1.2 var(--body);text-decoration:none;clip-path:var(--cut-action);
+  cursor:pointer;transition:background .2s,transform .28s var(--ease-settle)
+}
+.yh-tool{padding:0;width:44px;height:44px;clip-path:var(--cut-tool);background:var(--white)}
+.yh-button svg,.yh-tool svg{width:1.3em;height:1.3em}
+.yh-button:hover,.yh-tool[aria-pressed="true"]{color:var(--yellow);background:var(--ink)}
+.yh-button:active,.yh-tool:active{transform:translateY(2px)}
+.yh-button:focus-visible,.yh-tool:focus-visible{box-shadow:inset 0 0 0 3px currentColor}
+.yh-title{font:900 clamp(28px,3.45vw,68px)/1.12 var(--zh);letter-spacing:-.045em}
+.yh-id{font:600 .75rem/1.2 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.05em}
+.yh-rule{display:flex;align-items:center;gap:.6em}
+.yh-rule:before{content:"";display:block;width:2.6em;height:.88em;background:repeating-linear-gradient(117deg,currentColor 0 3px,transparent 3px 6px)}
+.yh-sheet{padding:clamp(16px,2vw,32px);background:var(--white);box-shadow:var(--depth)}
+@media(prefers-reduced-motion: reduce){.yh-button,.yh-tool{transition:none}}

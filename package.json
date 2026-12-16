@@ -14,6 +14,12 @@
     "test:layout": "node tests/run.mjs layout",
     "test:release": "node tests/release.mjs",
     "test:pages": "node tests/pages.mjs",
+    "art:find": "node tools/art/find.mjs",
+    "art:build": "node tools/art/site.mjs",
+    "art:pages": "node tools/art/site.mjs --portfolio",
+    "art:serve": "node tools/art/serve.mjs",
+    "art:check": "node tools/art/validate.mjs",
+    "art:test": "node tests/art-library.mjs",
     "test:published": "node tests/published.mjs",
     "photo": "node tools/photo.mjs"
   },

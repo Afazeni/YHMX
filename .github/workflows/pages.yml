@@ -15,7 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -27,9 +27,12 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm run pages
       - run: npm run test:pages
+      - name: Assemble and verify the separate Art Library
+        if: github.repository == 'Yhmx6/YHMX'
+        run: npm run art:pages
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: public
+          path: ${{ github.repository == 'Yhmx6/YHMX' && '.work/art-pages' || 'public' }}
 
   deploy:
     if: github.ref == 'refs/heads/main'
