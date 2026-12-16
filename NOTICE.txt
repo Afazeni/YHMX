@@ -49,3 +49,26 @@ in standalone editions.
   Anybody         SIL OFL 1.1   media/fonts/anybody-LICENSE.txt
   Martian Mono    SIL OFL 1.1   media/fonts/martian-mono-LICENSE.txt
   Noto Sans SC    SIL OFL 1.1   media/fonts/noto-sans-sc-LICENSE.txt
+
+YHMX Art Library · public edition
+
+The same split applies to the library and the archive. Original implementation
+code is under MIT. Original visual art, rendered assets, exported 3D assets,
+artistic audio samples, historical screenshots and editorial content carry
+CC BY-NC 4.0 to the extent owned by YHMX. These terms do not replace third-party
+licenses. Historical illustrations and software examples retain their original
+credits. No private journal, personal database or local camera application is
+part of this distribution.
+
+The library includes code and examples derived from the following MIT projects.
+Their complete notices are included in the website's library and download kits.
+
+  Motion assets · Leonxlnx (2026) · LICENSES/taste-LICENSE.txt
+  https://github.com/Leonxlnx/taste-skill/tree/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/assets/motion
+  Liquid Glass · gentpan (2026) · LICENSES/glass-LICENSE.txt
+  https://github.com/gentpan/liquidglass/blob/d5db099ef00828496aa2733e4f35542c05a0b1f8/lib/liquid-glass.js
+
+Inside a library download, the project license, CC text, this notice and the
+third-party notices are under standards/. The font licenses travel with the
+WOFF2 files in files/02-type/. Standalone historical demos are distributed
+with these notices. Retain the notices if redistributing the relevant files.

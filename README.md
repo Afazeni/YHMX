@@ -7,13 +7,26 @@
 
 # YHMX · 个人终端
 
-**[打开在线作品集](https://yhmx6.github.io/YHMX/)**　·　[截图与海报](docs/gallery.md)　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
+**[打开在线作品集](https://yhmx6.github.io/YHMX/)**　·　**[美术资源库](art-library/README.md)**　·　[截图与海报](docs/gallery.md)　·　[下载离线版](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html)　·　[换成自己的内容](docs/customize.md)　·　[English](README.en.md)
 
 一条铁路线串起三处虚构地景。选中海岸环线，再打开影像记录，就能看到白模里的高架桥出现在海湾上空。转动一台机械地月仪，旁边的月相海报也会换成对应的相位。
 
 这是一个用原生 JavaScript、Three.js 和 Canvas 制作的个人网站。浏览器负责绘制地形、列车、机械结构和印版，发布后只需静态托管。
 
 **[代码采用 MIT，可商用](LICENSE)　·　[视觉素材与文档正文采用 CC BY-NC 4.0，仅限非商业使用](#许可与署名)**
+
+## 美术资源库
+
+[资源清单与用法](art-library/README.md)　·　[下载资源包](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0)
+
+<a href="art-library/README.md"><img width="100%" src="docs/images/art-library/home.webp" alt="YHMX 美术资源库，可按站点、版本及格式查找地形、影像、海报和界面组件"></a>
+
+如果想拆开一张海报、对照两版海岸的构图，或取用某个图标，可以下载独立的美术资源库。它收录 **335 条资源和 447 项设计记录**。选中素材后可以一起导出，也可以复制带编号和来源的参考单。
+
+- **完整公开版** `YHMX-Art-Library.zip`，约 939 MiB。完整解压，双击根目录的 `index.html`。无需安装 Node.js 或启动服务器。
+- **可复用原件包** `YHMX-Art-Kit.zip`，约 134 MiB。包含 201 条现行素材和 51 条往期可用变体，适合直接按文件夹取用。
+
+资源包在 GitHub Releases 的 `art-v1.0.0` 下单独提供。在线作品集与网站离线版保持原样。
 
 ## 《沿线》九宫格
 

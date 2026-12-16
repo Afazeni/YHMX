@@ -7,11 +7,24 @@
 
 # YHMX · Field Terminal
 
-**[Launch the portfolio](https://yhmx6.github.io/YHMX/)** · [Gallery](docs/gallery.md) · [Offline HTML](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html) · [Static site ZIP](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-site.zip) · [简体中文](README.md)
+**[Launch the portfolio](https://yhmx6.github.io/YHMX/)** · **[Art Library](art-library/README.md#english)** · [Gallery](docs/gallery.md) · [Offline HTML](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-public.html) · [Static site ZIP](https://github.com/Yhmx6/YHMX/releases/latest/download/YHMX-site.zip) · [简体中文](README.md)
 
 Three fictional stops share a railway. Pick the coastal viaduct on the model, open the camera, and find the same bridge above the bay. Set a phase on the mechanical orrery to see it printed on a moon poster. The Chinese-language site runs on native JavaScript, Three.js, WebGL and Canvas.
 
 **[MIT code, commercial use allowed](LICENSE) · [CC BY-NC 4.0 artwork and documentation prose, noncommercial use only](#licensing)**
+
+## Art Library
+
+[Contents and usage](art-library/README.md#english) · [Download the packs](https://github.com/Yhmx6/YHMX/releases/tag/art-v1.0.0)
+
+<a href="art-library/README.md#english"><img width="100%" src="docs/images/art-library/home.webp" alt="The YHMX Art Library with filters for terrain, images, prints and interface elements"></a>
+
+Browse **335 asset entries and 447 design studies** offline. Compare versions, explore layered terrain, edit a print or export a selection with its sources and attribution notes.
+
+- **YHMX-Art-Library.zip** (about 939 MiB) includes the viewer and design archive. Extract the entire folder and open the root `index.html`. No server or Node.js installation is needed.
+- **YHMX-Art-Kit.zip** (about 134 MiB) contains 201 current entries and 51 reusable variants, organized by category.
+
+The two packs are published separately under `art-v1.0.0`. The portfolio and its own offline edition are unchanged.
 
 ## Along the Line
 
